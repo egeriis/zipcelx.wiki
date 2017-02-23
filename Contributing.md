@@ -22,13 +22,20 @@ git clone https://github.com/your-username/redux-json-api.git
 To run tests:
 
 ```
-npm run test
+npm run test // Will run tests once
 ```
 
 To continuously watch and run tests, run the following:
 
 ```
 npm run test:watch
+```
+
+### Linting
+
+To Lint
+```
+npm run lint
 ```
 
 ### Building
@@ -39,6 +46,9 @@ To build run:
 npm run build
 ```
 
+### Quality insurance
+The `build` command should handle it but always run the `lint` command to ensure we are all developing with the same code standards.
+
 ### Submitting a Pull Request
 
 For non-trivial changes, please open an issue with a proposal for a new feature or refactoring before starting on the work. We don’t want you to waste your efforts on a pull request that we won’t want to accept.
@@ -48,7 +58,7 @@ On the other hand, sometimes the best way to start a conversation *is* to send a
 1. Open a new issue in the [Issue tracker](https://github.com/dixieio/redux-json-api/issues)
 1. Fork the repo
 1. Create a new feature branch based off the `master` branch
-1. Create *breaking test(s)* before implementing any fixes or functionality
+1. Create breaking test(s) before implementing any fixes or functionality
 1. Make your changes
 1. Submit a pull request, referencing any issue that it resolves
 
