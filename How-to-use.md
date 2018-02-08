@@ -4,13 +4,13 @@ Install using yarn, npm, or download the files, whatever you prefer. [lib](https
 
 zipcelx has one default export:
 
-```
+```js
 zipcelx(config: Config): Promise<Blob>
 ```
 
 Config type:
 
-```
+```js
 type Cell = {
   value: string | number,
   type: 'string' | 'number'
