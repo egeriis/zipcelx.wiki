@@ -28,7 +28,7 @@ npm run test // Will run tests once
 To continuously watch and run tests, run the following:
 
 ```
-npm run test:watch
+npm run test:dev
 ```
 
 ### Linting
